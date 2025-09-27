@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 2 - Escreva um algoritmo para ler 2 valores informados pelo usuário e enquanto o segundo valor informado for igual ou menor que ZERO, deve ser lido um novo valor, mas para a mesma variável. Ou seja, para o segundo valor não pode ser aceito o valor zero nem um valor negativo. 
+        // O seu programa deve imprimir o resultado da divisão do primeiro valor lido pelo segundo valor e exibir o resultado ao usuário.
+
+        let num1 = parseFloat(prompt("Digite o 1º número:"));
+        console.log(num1);
+        while (num1 <= 0) {
+            num1 = parseFloat(prompt("número inválido, menor que zero, digite outro:"))
+            console.log("tentativa:"+num1);
+
+            if (num1 != 0 && num1 > 0) {
+                break;
+            }
+        }
+
+
+        let num2 = parseFloat(prompt("Digite o 2º número:"));
+        while (num2 <= 0) {
+            num2 = parseFloat(prompt("número inválido, menor ou igual a zero, digite outro:"))
+
+            if (num2 != 0 && num2 > 0) {
+                break;
+            }
+        }
+
+        let divisao = num1 / num2;
+        let resultado = divisao.toFixed(2);
+        
+
+        document.write("Primeiro número digitado: "+ num1);
+        document.write("<br>Segundo número digitado: "+ num2);
+        document.write("<br>"+num1+" dividido por "+ num2);
+        document.write("<br>é igual a "+ resultado);
+
+
+    </script>
+</body>
+
+</html>

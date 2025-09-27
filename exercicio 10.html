@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //10 - Escreva um programa em que o usuário informe 10 valores e escreva quantos desses valores lidos estão entre os números 24 e 42 (incluindo os valores 24 e 42) e quantos deles estão fora deste intervalo.
+
+        let numero = [];
+        let valores_contidos = [];
+        let i = 0;
+        let j = 0;
+
+        do {
+            i++;
+            numero[i] = parseInt(prompt("Digite o " + (i) + "º número:"));
+            if (numero[i] >= 24 && numero[i] <= 42) {
+                valores_contidos[j] = numero[i];
+                j++;
+            }
+        } while (i < 10);
+
+        alert("Valores contidos entre os números 24 e 42:");
+        for (i = 0; i < j; i++) {
+            alert((i+1) + "º Valor: " + valores_contidos[i])
+        }
+
+        document.write("Valores contidos entre os números 24 e 42:<br>");
+        for (i = 0; i < j; i++) {
+            document.write((i+1) + "º Valor: " + valores_contidos[i]+"<br>")
+        }
+
+
+    </script>
+</body>
+
+</html>

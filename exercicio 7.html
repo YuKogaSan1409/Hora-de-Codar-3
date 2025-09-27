@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //7 - Escreva um algoritmo para ler as notas de avaliações de um aluno, calcule e imprima a média (simples) desse aluno. Só devem ser aceitos valores válidos durante a leitura (0 a 10) para cada nota. São 6 notas ao total.
+        //Caso o valor informado para qualquer uma das notas esteja fora do limite estabelecido, deve ser solicitado um novo valor ao usuário.
+
+        let notas = [];
+        let decida;
+        let acum = 0;
+        let i = 0;
+        let acum_de_notas = 0;
+
+        do {
+            notas[i] = parseInt(prompt("Digite a " + (i + 1) + "º nota:"));
+            while (notas[i] < 0 || notas[i] > 10) {
+                notas[i] = parseInt(prompt("Digite uma nota que esteja entre 0 e 10:"));
+            }
+            acum_de_notas += notas[i];
+            acum += 1;
+
+            decida = parseInt(prompt("Deseja colocar mais uma nota?\n\n[1]-Sim\n[2]-Não"));
+            i++;
+        } while (decida == 1);
+        console.log("Acum:" + acum);
+        console.table(notas);
+        console.log("Acumulador de notas:" + acum_de_notas)
+
+        let media = acum_de_notas/acum;
+        alert("A média do aluno é "+media);
+
+
+    </script>
+</body>
+
+</html>

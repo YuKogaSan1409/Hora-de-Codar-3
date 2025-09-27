@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //4 - Faça um algoritmo que calcule e escreva a média aritmética dos números inteiros entre 15 (inclusive) e 100 (inclusive).
+
+        let i = 0;
+        let contador = 0;
+        let acumulador = 0;
+
+        while (i >= 0) {
+
+            if (i >= 15 && i <= 100) {
+                acumulador = acumulador + i;
+                contador++;
+                console.log("Contador: "+contador);
+
+            }else if(i > 100){
+                break;
+            }
+
+            i++;
+        }
+        console.log("acumulador: "+acumulador)
+
+        let media = acumulador / contador;
+        alert("A media dos números de 15(inclusive) até 100(inclusive) é igual a "+media+"\nSendo a soma de 15 até 100: "+acumulador+"\nOnde são "+contador+" , ou seja, 85 números entre 15 e 100, + 1 .")
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //1 - Crie uma bomba relógio (usando somente código - para deixar claro!) cuja contagem regressiva vá de 30 a 0. No final da repetição escreva "EXPLOSÃO".
+
+        // System.out.print("Digite a quantidade de tempo, em segundos,\nque sua bomba explodirá:");
+		// int tempo = entra.nextInt();
+		// //int cronometro = tempo + 1
+		// int i = 0;
+        // while (i < tempo) {
+        //     System.out.println(tempo - i);
+        //     i++;
+        // }
+        // System.out.print("BOOM!!");
+
+        let tempo = parseInt(prompt("Digite a quantidade de tempo, em segundos,\nque sua bomba explodirá:"));
+        let i = 0;
+
+        while(i <= tempo){
+            document.write("<br>"+(tempo-i));
+            i++;
+        }
+
+        document.write("<br>BUUM!");
+
+    </script>
+</body>
+
+</html>

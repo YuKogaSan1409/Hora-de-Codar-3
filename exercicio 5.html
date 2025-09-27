@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //5 - Faça um algoritmo que calcule e escreva a média aritmética dos dois números inteiros informados pelo usuário e todos os números inteiros entre eles. Considere que o primeiro sempre será menor que o segundo.
+
+        let parametro;
+        let contador = 0;
+        let acumulador = 0;
+
+        let num1 = parseInt(prompt("Digite o 1º valor:"));
+        let num2 = parseInt(prompt("Digite o 2º valor:"));
+        console.log("Primeiro número digitado: " + num1);
+        console.log("Segundo número digitado: " + num2);
+
+        if (num1 > num2) {
+            parametro = num1;
+        } else {
+            parametro = num2;
+        }
+
+        for (let i = 0; i < parametro; i++) {
+
+            if (i >= num1 && i <= num2) {
+                acumulador += i;
+                contador++;
+                if (i > num2) {
+                    break;
+                }
+            } else if (i >= num2 && i <= num1) {
+                acumulador += i;
+                contador++;
+                if (i > num1) {
+                    break;
+                }
+            }
+        }
+        console.log("Acumulador: " + acumulador);
+        console.log("Contador: " + contador);
+
+        let media = acumulador / contador;
+        console.log("Media: " + media);
+
+        alert(media);
+
+
+
+    </script>
+</body>
+
+</html>

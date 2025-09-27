@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //6 - Escreva um programa para ler 2 notas de um aluno, calcular e imprimir a média final. Considere que a nota de aprovação é 9,5. Logo após escrever a mensagem "Calcular a média de outro aluno Sim/Não?" e solicitar um resposta. Se a resposta for "S", o programa deve ser executado novamente, caso contrário deve ser encerrado exibindo a quantidade de alunos aprovados.
+
+        let nome = [];
+        let media = [];
+        let i = 0;
+        let j = 0;
+
+        let num1, num2, resposta;
+
+        do {
+            i++;
+            nome[i] = prompt("Nome do aluno(a):");
+            num1 = parseInt(prompt("Primeira Nota:"));
+            num2 = parseInt(prompt("Segunda Nota:"));
+
+
+            media[i] = (num1 + num2) / 2;
+            alert("A media do aluno(a) " + nome[i] + " é " + media[i]);
+
+            if (media[i] >= 9.5) {
+                alert("O aluno " + nome[i] + " foi Aprovado!");
+            } else {
+                alert("O aluno " + nome[i] + " foi Reprovado!");
+            }
+
+            resposta = parseInt(prompt(" Deseja calcular a media de mais um aluno?\n[1]-Sim\n[2]-Não"));
+
+            if (resposta == 2) {
+                document.write("Histórico de médias:<br>");
+                for (let z = 0; z < i; z++) {
+                    if (media[z + 1] > 9.5) {
+                        document.write(nome[z + 1] + "  sua media é  |" + media[z + 1] + "| |APROVADO|<br>");
+                    } else {
+                        document.write(nome[z + 1] + "  sua media é  |" + media[z + 1] + "| |REPROAVADO|<br>");
+                    }
+                }
+            }
+            
+        } while (resposta == 1);
+
+    </script>
+</body>
+
+</html>
